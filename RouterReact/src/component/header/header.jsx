@@ -72,9 +72,7 @@ export default function Header() {
                                 >
                                     Github
                                 </NavLink>
-                            </li>
-
-                            
+                            </li>                            
                         </ul>
                     </div>
                 </div>
